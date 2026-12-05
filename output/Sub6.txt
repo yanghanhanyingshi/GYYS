@@ -3,9 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.32:5269?security=reality&encryption=none&pbk=meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&sni=max.ru&sid=4b198dc3bfffb7af#@B2Hub
-vless://0d4f8af8-c630-4e8c-a4f0-d2eb6dda07d4@65.109.208.248:53859?flow=xtls-rprx-vision&encryption=none&security=reality&sni=www.google.com&fp=chrome&pbk=rPG59koZDUe1yYplaGmra5WTBG7ZOBWyBLR5uF5wtCg&sid=a3a8a96cf8&spx=/bb2261f3c3fec88&type=tcp&headerType=none#🇩🇪All⁶ | @BigSmoke_Config
-vless://0d863091-6358-4cf5-9d3a-a47f29997baf@91.107.166.1:443?security=&encryption=mlkem768x25519plus.random.0rtt.swY_aKEuuHUHKO0BHVV2uot-UFbtrXpLWr7g8uZk0xk&headerType=http&type=tcp#@Tarkahodeh 🏴󠁧󠁢󠁷󠁬󠁳󠁿
 vless://0d93e96f-8415-47af-b600-7d22d3231daa@66.33.22.226:42699?path=/&security=&encryption=none&type=ws#@Tarkshodeh 🇺🇲
 vless://0dcefe19-a42a-4d57-96be-83dcbffd425f@200.96.106.2:9889?flow=xtls-rprx-vision&encryption=none&security=reality&sni=tiktok2.transitbp2systems.com&fp=chrome&pbk=GPwEGfRBoztNbcAvfX4ojY9FJ1vaMD3v21tnIrN2xyE&type=tcp&headerType=none#𝐂𝐡𝐚𝐧𝐧𝐞𝐥: @ISVvpn
 vless://0dcefe19-a42a-4d57-96be-83dcbffd425f@200.96.106.2:9889?security=reality&encryption=none&pbk=GPwEGfRBoztNbcAvfX4ojY9FJ1vaMD3v21tnIrN2xyE&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tiktok2.transitbp2systems.com#Telegram  ⚜️𝗝𝗼𝗶𝗻 ➠ @EXPRESSVPN_420
@@ -503,3 +500,6 @@ vless://2dacc738-5720-4824-b8bc-e3db57596ba7@178.94.25.73:10443?security=none&en
 vless://2dbf38e2-a0bc-4c65-8899-678818878bf4@fast.mo-chephosting.ir:53421?mode=auto&path=/&security=none&encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&host=cafeariel.ir&type=xhttp#@EXPRESSVPN_420🚀
 vless://2dcf2405-102b-471f-be53-296b0bf8c1a7@89.42.196.237:2030?mode=auto&path=/ZIRO&security=reality&encryption=mlkem768x25519plus.native.0rtt.Zig_uuifp-MrjbXA4ROLhXyqbLUGVZtgTIlxReYUYTg&pbk=3mA0RBw4RFVbXJN3RbtA4U0TsaD4EtVELLyQ9K8xww8&host=ZIRO&fp=chrome&type=xhttp&sni=amp-api-edge.apps.apple.com&sid=135ce189ff681b18#@Shh_Proxy-New⁷
 vless://2df56fd0-d1b7-4793-b877-acd356d960f7@172.67.71.217:443?path=/?ed=8080&security=tls&encryption=none&host=download-93w.pages.dev&fp=chrome&type=ws&sni=pages.dev#🩵+@Azarakhsh_Proxy+🩷
+vless://2e0d103e-b600-4203-a585-4fb8f1357b46@195.216.168.74:8080?security=none&encryption=mlkem768x25519plus.native.0rtt._qY-brAcMXtzprRGmtNR-3jlCCnlvdg7Lg-v4pbGFE0&host=digikala.com&headerType=http&type=tcp#@Nexus_Panell چنل تلگرام
+vless://2e305ebe-f6e6-4689-b32f-cd04ab5ff541@188.114.96.9:443?path=/vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev&fp=chrome&type=ws&allowInsecure=0&sni=IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV#@Tarkshodeh 🇨🇵
+vless://2e3471c1-9eb0-4810-aec3-09c1118d2dfc@104.16.241.253:80?encryption=none&security=none&type=ws&host=morning-wildflower-70dd-ppal03.xotocip989.workers.dev&path=/?ed=2560#👽Tel: @pPal03👽جوین بدید گوگولیا👽

@@ -3,9 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.154.113:8443?path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&encryption=none&host=freeceshi6.frii.site&fp=chrome&type=ws&sni=freeceshi6.frii.site#✧𝗝𝗼𝗶𝗻 ➠ @v2raymelliii✧
-vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.154.113:8443?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=freeceshi6.frii.site&fp=chrome&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#@v2ray313 کانالمون 🍈
-vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.154.113:8443?path=/proxyip=ProxyIP.JP.CMLiussss.net&security=tls&encryption=none&insecure=0&host=freeceshi6.frii.site&fp=chrome&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#@FarazV2ray
 vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.154.113:8443?path=/proxyip=ProxyIP.JP.CMLiussss.net&security=tls&encryption=none&insecure=0&host=freeceshi6.frii.site&fp=chrome&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#@V2raySaman
 vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.154.113:8443?path=/proxyip=ProxyIP.JP.CMLiussss.net?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&host=freeceshi6.frii.site&fp=chrome&type=ws&sni=freeceshi6.frii.site#@v2ray_phoenix
 vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.154.113:8443?path=/proxyip=ProxyIP.JP.CMLiussss.net?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&host=freeceshi6.frii.site&type=ws&sni=freeceshi6.frii.site#@v2ray_phoenix
@@ -503,3 +500,6 @@ vless://679d0fcc-4c72-4073-8f1d-311b69ef72b5@2.31.100.78:13060?security=&encrypt
 vless://67ccfdee-bdc2-43a0-bdf4-c22008a1f9d8@ci.cloudof1.ir:2053?security=none&encryption=none&headerType=none&type=tcp#@V2rayNGVPN > کانفیگ رایگان
 vless://67ccfdee-bdc2-43a0-bdf4-c22008a1f9d8@ci.cloudof1.ir:2053?security=none&encryption=none&headerType=none&type=tcp#🇩🇪236849 | ⚡️Telegram = t.me/SOSkeyNET
 vless://67eb6b17-7797-4ded-bf52-423c4c5f6cbd@87.239.249.137:443?security=reality&encryption=none&pbk=G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.foxsports.com&sid=91af08b1ce1f#@hopev2ray💜
+vless://67f172ad-4f6d-4319-8a75-f0b5cdf17588@homestead-walloping.sports-streams.org:443?mode=auto&path=/&security=reality&encryption=none&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&host=samoanews.com&fp=chrome&type=xhttp&sni=samoanews.com#kurdconfig
+vless://67f9f480-e778-4949-adac-d75a13745090@panel.jorvexo.ir:1152?mode=auto&path=/&security=reality&encryption=none&extra={"scMaxEachPostBytes":"1000000","scMinPostsIntervalMs":"30","xPaddingBytes":"100-1000"}&pbk=Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE&fp=chrome&spx=/&type=xhttp&sni=in.tradingview.com&sid=ead6bdba606219a2#@meliproxyy
+vless://67f9f480-e778-4949-adac-d75a13745090@panel.jorvexo.ir:1152?mode=auto&path=/&security=reality&encryption=none&extra={"scMaxEachPostBytes":"1000000","scMinPostsIntervalMs":"30","xPaddingBytes":"100-1000"}&pbk=Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE&fp=chrome&spx=/&type=xhttp&sni=in.tradingview.com&sid=ead6bdba606219a2#MTMVPN

@@ -3,9 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://9a671182-63d4-40b0-a203-2cac6f7f0ccf@199.232.20.113:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&encryption=none&insecure=0&host=Winrara-accxh-python3.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=community.fastly.steamstatic.com#@Shh_Proxy-New⁴
-vless://9aab8f39-ccb3-44ea-acdc-a8aefe211287@45.164.20.114:10226?security=none&encryption=none&headerType=none&type=tcp#@Begoo_VPN ²⁹⁷
-vless://9afdc92d-4e88-4787-8d75-c95f7685d294@free-server.techsonic.dev:443?allowInsecure=1&encryption=none&fp=chrome&security=tls&sni=aka.ms&type=tcp#🇳🇱03 | ⚡Telegram = t.me
 vless://9afdc92d-4e88-4787-8d75-c95f7685d294@free-server.techsonic.dev:443?sni=aka.ms&fp=chrome&security=tls#🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱
 vless://9b44bfb4-9d28-4870-9fc3-5154d6d462ff@194.87.161.60:4100?path=/v1&security=none&encryption=none&type=ws#@hopev2ray💙
 vless://9b4792ad-187a-4775-bf4f-9b17b0a774ce@194.41.112.152:8443?security=reality&encryption=none&pbk=TNsQJHoX2M2u07a6oEPb3tY9U08Aph4Qvdk76dAZdio&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mozilla.org&sid=82ed5803a8047a3e#@hopev2ray
@@ -503,3 +500,6 @@ vless://b58564f3-bcc4-4af9-8a47-7ad8039cba93@37.16.74.45:8443?encryption=none&ho
 vless://b58564f3-bcc4-4af9-8a47-7ad8039cba93@37.16.74.45:8443?mode=auto&path=/api/v6/media/22154fc8/&security=reality&encryption=none&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&fp=chrome&spx=/&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#@ICV2RAY
 vless://b58564f3-bcc4-4af9-8a47-7ad8039cba93@37.16.74.45:8443?mode=auto&path=/api/v6/media/22154fc8/&security=reality&encryption=none&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&fp=chrome&spx=/&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#@MigMigVPNSHOP
 vless://b58564f3-bcc4-4af9-8a47-7ad8039cba93@67.159.18.8:8443?encryption=none&fp=&host=www.novinky.cz&mode=auto&path=/api/v6/media/02b73b0f/&pbk=T1ox3NAq2XpBQWzzHfro5L1ltDC6bv7ouFOYceuPmWQ&security=reality&sid=27f8050c&sni=www.novinky.cz&type=xhttp#@OutlineReleasedKey
+vless://b585dc5e-55bf-4a8b-913a-27c9ccac05c3@81.95.4.189:443/?type=ws&encryption=none&flow=&host=bab-6.site&path=/vws/&security=tls&sni=bab-6.site&fp=chrome#🇩🇪227412 | ⚡️Telegram = t.me/v2ray_configs_pools
+vless://b5996712-ec8d-4339-8254-3e274b2147b9@mhpanel.kigaping.com:443?security=reality&alpn=h2,http/1.1&encryption=none&pbk=oYK6_MN_WiKX4kpgQfyccQTSQyCNERYIDYTL8Yz7sQ0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=snapp.ir&sid=2c087d9278098d82#@VPsave
+vless://b5996712-ec8d-4339-8254-3e274b2147b9@mhpanel.kigaping.com:443?security=reality&alpn=h2,http/1.1&encryption=none&pbk=oYK6_MN_WiKX4kpgQfyccQTSQyCNERYIDYTL8Yz7sQ0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=snapp.ir&sid=2c087d9278098d82#@meliproxyy

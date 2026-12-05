@@ -3,6 +3,7 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg@84.247.155.196:80#@ConfigV2RayNG 🇯🇵
 ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg@84.247.155.196:80#@VPsave
 ss://YWVzLTI1Ni1nY206MTIzNDU2@0.1.2.3:0#📡电报频道:@clashv8
 ss://YWVzLTI1Ni1nY206MTIzNDU2@0.1.2.3:4#📡电报频道:@clashv8
@@ -502,4 +503,3 @@ ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@178.162.254.38:8388#[🇩🇪]t.me/v2ray_con
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@178.162.254.38:8388#برای اتصال دائمی جوین شو⭐ TelegramID ⌲Express_freevpn 🪩
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.78:8388#@VConfing
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.78:8388#@i10VPN³
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.78:8388#@i10VPN¹

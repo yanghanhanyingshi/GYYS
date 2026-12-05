@@ -3,6 +3,7 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://94a36075-670c-408f-a81e-601f98e7ecc5@www.cdnwizardxray.com:22?security=none&encryption=mlkem768x25519plus.native.0rtt.LiAF7TBMB4ODfh3BchCzsFXcYv-Jb87Fshc5y_MnaTU&host=render.com&headerType=http&type=tcp#🇺🇸 UpsetVPN|🚫 ɴᴏ ᴀᴅꜱ
 vless://94b0cde3-a305-4d89-a192-575339220c7f@104.16.233.169:80?encryption=none&security=none&type=ws&host=flat-rain-e26e-ppal03.cigoyob991.workers.dev&path=/?ed=2560#🔴⚪️🔵Ch: @pPal03🔴⚪️🔵جوین بدید عزیزان🔴⚪️🔵
 vless://94b0cde3-a305-4d89-a192-575339220c7f@104.24.91.178:80?encryption=none&security=none&type=ws&host=flat-rain-e26e-ppal03.cigoyob991.workers.dev&path=/?ed=2560#🔴⚪️🔵Ch: @pPal03🔴⚪️🔵جوین بدید عزیزان🔴⚪️🔵
 vless://94e8156c-85bf-4957-8a9d-41e58c5e353d@perplexity.ai:443?path=/t.me-SubGift&security=tls&alpn=http/1.1&encryption=mlkem768x25519plus.native.0rtt.mk-Ghe5mEqyBu0IdBYJfAgVaiL3NiFY3B-WtmnLKjD4&insecure=0&host=now.subgift5net.cyou&fp=unsafe&type=ws&allowInsecure=0&flow=xtls-rprx-vision&sni=now.subgift5net.cyou#Join: t.me/SubGift-218
@@ -502,4 +503,3 @@ vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@83.136.209.155:443?security=reality
 vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@83.136.209.155:443?security=reality&encryption=none&pbk=k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&sni=weather.com&sid=144fe914a10b2e#@MARAMBASHI 🇷🇺
 vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@83.136.209.155:443?security=reality&encryption=none&pbk=k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&sni=weather.com&sid=144fe914a10b2e#Telegram 👉🏼 @planB_net  • 10
 vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@83.136.209.155:443?security=reality&encryption=none&pbk=k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&sni=weather.com&sid=144fe914a10b2e#Telegram%@VPNConnectd
-vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@v2ray.x0netbot.net:443?security=reality&encryption=none&pbk=k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA&headerType=none&type=tcp&sni=weather.com&sid=79440bc100#@FarazV2ray

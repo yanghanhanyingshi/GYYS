@@ -3,6 +3,7 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@216.219.92.181:25323?security=reality&encryption=none&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn-usa.peregrine-sub.net&sid=9b4f3c3936a17085#@outline_ir
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@216.219.92.181:25323?security=reality&encryption=none&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn-usa.peregrine-sub.net&sid=9b4f3c3936a17085#[✅] [🇺🇸 US] VLESS-Reality | src:0xradikal-all | 8ms
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@bd09cbr.nl10.hopnode.icu:25360?security=reality&encryption=none&pbk=pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=bd09cbr.nl10.hopnode.icu&sid=4a32765e4de4cfc9#@NexGozar | 2
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@cdn-usa.peregrine-sub.net:25323?security=reality&encryption=none&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn-usa.peregrine-sub.net&sid=9b4f3c3936a17085#@VPsave
@@ -502,4 +503,3 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.106:52014?security=reali
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.106:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@V2ray_Alpha🏓 7
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.106:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@v2ray313 کانالمون 🌷
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.106:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@vpnsal
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.106:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#TEHRANARGO@ چنل تلگرام

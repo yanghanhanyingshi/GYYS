@@ -3,10 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://8ba8e5f9-ff30-4e0e-aa4d-5e48d99a559c@mekfk.spider1999.kdns.fr:443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=mekfk.spider1999.kdns.fr#Mk-23xmczrau3
-vless://8bc175f4-798e-49a7-ad13-ba258f0c6ffe@190.93.247.155:8880?path=/@LIGHTNING6,+@LIGHTNING6&security=none&encryption=none&host=liV2rayd.善良的闪电.monster&type=ws#@V2rayNPVTConfig
-vless://8bcdddb3-3154-49e1-ab64-1998e1131c02@7745d457679e0e477745d457679e0e477745d457679e0e47.jvjvjvjvjvjvhhr.space:8080?mode=auto&path=/b4920d9c064cfe38c0021723&security=reality&encryption=none&pbk=ZrRUiPYpM3K35z4cTmMoDSBcQu_lk5k5NU4TrftiSEA&fp=chrome&type=xhttp&sni=aparat.com&sid=5ba803414e918143#چنل عضو شو @v2ra_config
-vless://8bcdddb3-3154-49e1-ab64-1998e1131c02@ip1.fastt.ir:2096?mode=auto&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=commm.varzeshfotsal.ir&type=xhttp&allowInsecure=0&sni=commm.varzeshfotsal.ir#چنل عضو شو @v2ra_config
 vless://8bcdddb3-3154-49e1-ab64-1998e1131c02@t1.valfena.ir:8080?mode=auto&path=/b4920d9c064cfe38c0021723&security=reality&encryption=none&pbk=ZrRUiPYpM3K35z4cTmMoDSBcQu_lk5k5NU4TrftiSEA&fp=chrome&type=xhttp&sni=aparat.com&sid=5ba803414e918143#چنل عضو شو @v2ra_config
 vless://8c105407-82fb-4dd1-8df4-916d34a7d3fe@80.76.43.245:443?mode=auto&path=/&security=reality&encryption=none&pbk=sJTPQLMDCyPAbRcaJM-P8Y3_xRVpEEGrvv-kkIuIuQE&host=www.google.com&fp=chrome&type=xhttp&sni=www.google.com#@fastkanfig
 vless://8c43ee34-87c9-457f-f804-09648b112569@game.celvixo.ir:2087?path=/&security=&encryption=none&host=cp.xelzano.ir&type=ws#monix_shop ⚡
@@ -503,3 +499,7 @@ vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@179.254.166.6:443?mode=gun&security
 vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@voucherportal.cleanfoodshop.org:443?path=/media/ws/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=voucherportal.cleanfoodshop.org#@NexGozar | 10
 vless://adc11f30-e4cb-4985-bf5e-f9ded69c019f@2.59.253.251:443?security=reality&encryption=none&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nvidia.com&sid=db04ce8bdb8900f1#@hopev2ray🖤
 vless://adcaa148-7c66-4282-a81a-99ec8afa029d@82.118.19.153:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE&security=reality&sid=670ed9f350bd8ee0&sni=www.cloudflare.com&type=tcp#@V2ray_confiig
+vless://adcaa148-7c66-4282-a81a-99ec8afa029d@82.118.19.153:443?encryption=none&flow=xtls-rprx-vision&fp=&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&pbk=Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE&security=reality&sid=670ed9f350bd8ee0&sni=www.cloudflare.com&type=tcp#@B2Hub
+vless://adce7c2a-3191-49ae-b61c-9b8258ea1b0e@89.208.113.16:443?security=&encryption=none&headerType=&type=tcp#🇫🇷139821 | ⚡️Telegram = t.me/SOSkeyNET
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk# ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#@MDvpnSEC (3)

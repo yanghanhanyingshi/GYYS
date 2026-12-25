@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"  data-adblockkey=MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBANnylWw2vLY4hUn9w06zQKbhKBfvjFUCsdFlb6TdQhxb9RXWXuI4t31c+o8fYOv/s8q1LGPga3DE1L/tHU4LENMCAwEAAQ==_oe9ILLgB/D6qkgQF97H5h8lsc39mEUdpx817DCA63+XLLd5qQ2TnW0RYK7EALYzTXzzfUnVzlYB0Md2/M1T6Tw==><head><meta charset="utf-8"><title>haogege.xyz&nbsp;-&nbsp;This website is for sale!&nbsp;-&nbsp;haogege Resources and Information.</title><meta name="viewport" content="width=device-width
+initial-scale=1.0
+maximum-scale=1.0
+user-scalable=0"><meta name="description" content="This website is for sale! haogege.xyz is your first and best source for information about haogege. Here you will also find topics relating to issues of general interest. We hope you find what you are looking for!"><link
+        rel="icon"
+        type="image/png"
+        href="//img.sedoparking.com/templates/logos/sedo_logo.png"
+/></head><body><img width="16" height="16" src="https://img.sedoparking.com/images/js_preloader.gif" alt="" /><script type="text/javascript">
+    function doRedirect() {
+        const request = new XMLHttpRequest();
+        request.open('GET'
+ "\/\/ip.haogege.xyz/search/tsc.php?ses\u003DogcIGbCm5sVirvkX8A4Hr9f\u002DmMOijLEJYxmeVlFlFUvxqgs6_q7bJTAvnle0WaqSUF107OagHYKjdpLVte8ho1MF64pBRL5PD4r0MDYb1UDye8FwfIvjwIHQAaZVaz7DvGBgaygVCeh6MQbF9rUI_YghRDWI6buVNG3QKTgi6pTlQ_2po2UFdkKppnTa63FbFA\u002DRjE\u002DJicEUMdTgAUhxJJ24qPn3gV0sCloNErkqbTN_G0xZSxq3cgyIncbfSlgdOklioa223BGLQSwGK9IV_nHUzqp0cq5mhCUZqE9PbeSHx2OxoeKcxSaytjysSkD7QXyEIZVVAGPxJ9zyrVuG0sUTGhcsANprOQ_ljh2fDQcC37NuUhjuNv9y33pgw\u0026cv\u003D2");
+        request.send();
+                request.onreadystatechange = function () {
+            if (request.readyState === 4 && request.status === 200) {
+                window.location = "\/\/ip.haogege.xyz\/search\/redirect.php\u003Ff\u003Dhttp\u00253A\u00252F\u00252Fresultlookup.com\u00253Fdn\u00253Dhaogege.xyz\u002526sksubid\u00253D253786\u002526_slsen\u00253D1\u0026v\u003DogcNxNb3vudJdvriSGDUQTZZOktTr\u002DH1Enc9otMMyODHmiBvBC9n\u002DCDc2guf0CQAUW5eBx55wy\u002DUo4CRuZy0Dzy8rDAcQZV1tW8is1kPK6rRoXfznKbx3qgXPCKU9UITYvLD51QBenvs0AzplTbsd7AI3gPIBI7hv1AokiN41QrBmzczLcoXukg\u002Drd4ZnpDWBte1NI\u0026l\u003Dogc\u002DLhIvS4I\u002DUX\u002DiY11GgbNDH8x4JWNDYYuVaXXibFpBCHih3PpSujmnXYCMD6b6HdXtQcT_Hgg8TSH0z672GJQFs61u34mC4QQ6kOhn_rpe9BjZAAYPRSNavSf7Sv6Zq4fbPoLsGnF8bo42bPcspZ8QVpi37HvjVA\u002Dw6UtLVsyWQBgZCjtmbPAW0Ih7BCx7b6rmZmfm4ftp_Pt5GY8VL2nJkG\u002DQH1WmLjQpkgV6goTT4mr2IYqXqDPn2YTAJhIFqoA6FgNxRc30lNpKA1wR2b918VK76JK1Lj6XejMtJseYwaaeLC1d8UZ4a8bD0sbnO0DcTO40KdT53wP76Aukhq0kuaI77n1VN4TZaNoSAgXoUw_hUPiBLYxtspNYtn1MOEk0FFSkUB9KKWVxVNmAzKlME84o\u002Dix7t2nWnLkJI60hJ79QKljFt7AvaNE1CtFcEia5MtM\u002DLhdldBrSb8tQKqEp20HvespWAw2GYpIailPa413_kIvbVWLYaWR5kch9a3A4CFYaEviEZ8bVXSbAIa2lGMYkE8_FL5cxUq\u002D8RUBO05d5mlK4bHS5W7QhVtRJrKJK\u002DYyLBzP097EQdzTOIvvER0gozn0x1MVBgpu\u002DGTfULIWI9HmiPx3LnqVDSK2C6yBgGlGCbSycMHlTVv0uNdJul\u002DoLOx7AJGCOKiQMvdMjJIZ\u002DO5tYs3W2vxtBYbaBpifUJA855DQ";
+            }
+        };
+            }
+    doRedirect();
+</script></body></html>
